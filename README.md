@@ -35,12 +35,25 @@ L'objectif est de prédire si une personne réussit ou non un test auditif en fo
 
 ```
 .
-├── Regression-Logistique.ipynb
+├── regression_logistique.ipynb
 └── README.md
 ```
 
 ---
+## Lancement
 
+1. Cloner le dépôt ou télécharger le notebook.
+2. Installer les dépendances :
+
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn
+```
+
+3. Ouvrir le notebook
+
+4. Exécuter les cellules dans l'ordre.
+
+---
 
 
 ## Compétences
